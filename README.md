@@ -17,7 +17,7 @@
 
 -⚡ Fun fact: I believe every small project brings me one step closer to building something impactful 🚀
 
-- 📫 How to reach me *anamikaks162003@gmail.com*
+- 📫 How to reach me : [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/anamikaks/)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
